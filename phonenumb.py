@@ -1,6 +1,6 @@
 import phonenumbers
 from phonenumbers import geocoder, carrier, timezone
-p1=phonenumbers.parse("+91 7483772856")
+p1=phonenumbers.parse("+91 9148552956")
 print("phone number location")
 print(geocoder.description_for_number(p1,"en"))
 
